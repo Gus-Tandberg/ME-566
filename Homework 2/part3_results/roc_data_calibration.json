@@ -1,0 +1,5 @@
+{
+  "calibration_sha256": "2e8f5defd94af8b5ecb339d690f46052d68d5d38ea5c973277a253f6869b6f3e",
+  "images_undistorted": true,
+  "ground_truth_method": "SIFT/RANSAC homography, approximate for 3D scenes"
+}

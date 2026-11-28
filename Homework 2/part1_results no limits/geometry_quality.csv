@@ -1,0 +1,8 @@
+image,homography_inliers,homography_success
+baseline,-1,True
+zoom1,127,True
+zoom2,43,True
+translation1,280,True
+translation2,35,True
+tilt1,381,True
+tilt2,224,True
