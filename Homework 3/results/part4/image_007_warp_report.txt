@@ -1,0 +1,15 @@
+Image 7: IMG_EO_4474.jpeg
+Source: 9248 x 6944 pixels
+Canvas: 10756 x 23903 pixels
+Canvas homography:
+[[ 1.07473485e+00 -1.25779962e-01  8.73768081e+02]
+ [-1.12527659e-02  6.66519635e-01  1.54025336e+04]
+ [ 9.66858346e-06 -2.33255251e-05  1.00000000e+00]]
+Transformed corners (TL, TR, BR, BL):
+[[8.73768081e+02 1.54025336e+04]
+ [9.92543279e+03 1.40428277e+04]
+ [1.07171050e+04 2.14857287e+04]
+ [4.20060814e-01 2.39023715e+04]]
+Footprint minimum (x,y): [4.20060814e-01 1.40428277e+04]
+Footprint maximum (x,y): [10717.10502652 23902.37150971]
+Entire geometric footprint contained: True
