@@ -1,0 +1,7 @@
+Images: 7
+Canvas: 10756 x 23903
+Scale: 1.0
+Feather width (source px): 250
+Comparison graphic: panorama_comparison_side_by_side.png
+Note: the side-by-side comparison is generated at reduced resolution using the preview images.
+Unblended compositing: later images overwrite earlier images in sequence.
