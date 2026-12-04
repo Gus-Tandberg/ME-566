@@ -1,0 +1,12 @@
+Images: 12
+Canvas: 7917 x 4696
+Scale: 1.0
+Feather width: 250 source px
+Orientation: horizontal
+Masking: False
+Downsampling: False
+CLAHE: True
+Grid features: True
+Grid matches: True
+Bottom detection exclusion: 0.0
+Inlier coverage check: True

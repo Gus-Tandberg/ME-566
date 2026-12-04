@@ -1,0 +1,8 @@
+Images: 12
+Canvas: 9685 x 4348
+Scale: 1.0
+Feather width: 250 source px
+Orientation: horizontal
+Masking: False
+Downsampling: False
+CLAHE: True
