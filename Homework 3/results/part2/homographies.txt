@@ -1,0 +1,23 @@
+IMG_EO_4464.jpeg: FAILED
+None
+
+IMG_EO_4467.jpeg: FAILED
+None
+
+IMG_EO_4469.jpeg: FAILED
+None
+
+IMG_EO_4470.jpeg: identity
+[[1. 0. 0.]
+ [0. 1. 0.]
+ [0. 0. 1.]]
+
+IMG_EO_4471.jpeg: FAILED
+None
+
+IMG_EO_4472.jpeg: FAILED
+None
+
+IMG_EO_4474.jpeg: FAILED
+None
+
