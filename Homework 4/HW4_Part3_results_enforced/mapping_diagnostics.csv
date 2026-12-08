@@ -1,0 +1,13 @@
+marker_id,confirmation_frame,samples,retained_samples,corner_spread_mm,status
+9,59,0,0,0.0,seed_multi_marker
+10,59,0,0,0.0,seed_multi_marker
+11,466,15,15,0.09127216536636876,confirmed
+12,59,0,0,0.0,seed_multi_marker
+13,191,15,15,0.06276810418491782,confirmed
+14,461,15,15,0.07786954346044159,confirmed
+15,199,15,15,0.09567715971149486,confirmed
+16,59,0,0,0.0,seed_multi_marker
+17,59,0,0,0.0,seed_multi_marker
+18,59,0,0,0.0,seed_multi_marker
+19,690,15,15,0.09235120781238045,confirmed
+20,684,15,15,0.07590340315358489,confirmed

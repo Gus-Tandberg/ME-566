@@ -1,0 +1,9 @@
+Seed frame: 59
+Anchor ID: 16
+Seed markers: 6
+Initial views: 15
+Plane edge/diagonal RMS (mm): 0.084604
+Seed pixel RMS before: 0.249634
+Seed pixel RMS after: 0.234463
+Refinement retained: True
+Optimizer: `ftol` termination condition is satisfied.
