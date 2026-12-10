@@ -1,0 +1,17 @@
+a: 653
+b: 713
+shared: 223
+shared_object: 171
+ransac_inliers: 96
+valid: 96
+valid_object: 78
+median_angle: 18.780234660221907
+rms: 0.3974986232595092
+coverage: 171162.21628793865
+score: 192.654447669245
+Units: baseline units
+Scale: 1.0
+Camera center 2: [ 0.94348448 -0.12584341  0.30659496]
+Evaluated pairs: 1
+Qualified pairs: 1
+Object classification is estimated by Part 2.

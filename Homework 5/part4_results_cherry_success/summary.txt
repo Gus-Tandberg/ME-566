@@ -1,0 +1,14 @@
+Seed frames: 653, 713
+Keyframes registered: 461/461
+Angular coverage around object: 357 deg
+All points: 61926
+Object points: 15606
+RMS reprojection error: 0.942 px
+Units: same as Part 3
+
+Compared points: 49 of 96
+Median 3D difference: 0.4629
+RMS 3D difference: 0.4722
+RMS after similarity alignment: 0.0282 (scale 1.1646)
+Median reprojection RMS over the same frames: two-view 117.513 px, multi-view 0.981 px
+Rotation difference of second seed camera: 2.681 deg

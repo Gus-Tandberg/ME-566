@@ -1,0 +1,12 @@
+Part 2: C:\Users\Gus\Dropbox\UND School\Fall 2026\ME 566\Homework 5\part2_results_20261209_170453_028117
+Part 3: C:\Users\Gus\Dropbox\UND School\Fall 2026\ME 566\Homework 5\part3_results_20261209_183155_384386
+Seed: 653, 713
+Scale: 1.0 (same as Part 3)
+Frames registered: 461/4121
+All multi-view points: 410
+Estimated orchid points: 200
+Common seed orchid IDs: 0
+RMS accepted reprojection error: 0.721226 px
+RMS 3D change on common orchid IDs: nan
+Local bundle adjustments accepted: 28/29
+No global bundle adjustment or loop closure. Failed frames excluded; reappearing IDs not merged. Comparison on other frames uses estimated poses and is not independent ground truth.

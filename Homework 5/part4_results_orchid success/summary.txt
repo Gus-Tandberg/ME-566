@@ -1,0 +1,9 @@
+Seed frames: 1013, 1043
+Keyframes registered: 477/477
+Angular coverage around object: 356 deg
+All points: 62189
+Object points: 17407
+RMS reprojection error: 0.966 px
+Units: same as Part 3
+
+No Part 3 points could be triangulated from three or more registered views.
