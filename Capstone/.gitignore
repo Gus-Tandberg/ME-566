@@ -1,0 +1,5 @@
+__pycache__/
+~$*
+# Over GitHub's 2 GB per-file limit (kept locally only)
+Outputs/10_main_colmap/house/consensus4/house_cloud.ply
+Outputs/SIFT Pipeline/house1_v2/cache_features.pkl

@@ -1,0 +1,14 @@
+[     0s] calibration loaded from stereo_calibration.npz (stereo RMS 0.403 px)
+[     0s] features reused from cache
+[     0s] 54/54 frames with SIFT stereo matches (median 2959 per frame)
+[     0s] frame links reused from cache
+[     0s] 359 verified frame links (of 1431 pairs)
+[     0s] bundle adjustment reused from cache (34 frames, disparity offset +0.045 px)
+[    25s] dense: 10714690 points from 34 frames; skipped (SGBM disagrees with SIFT): []
+[    41s] fused: 8742047 points seen by >= 2 frames -> 2294727 after 10.0 mm voxels
+[    54s] ground: largest plane was not horizontal; up from cameras
+[    65s] TSDF (20.0 mm voxels, 60.0 mm truncation, 34 frames): 167181 surface points on the object
+[    65s] object: 161660 points, extent [5540. 6083. 5346.] mm -> house2_cloud.ply
+[    76s] mesh: 704090 triangles, 1 component(s) -> house2_mesh.stl
+[    77s] measurements:
+[    77s] done -> outputs\11_sift_pipeline\house2_v2

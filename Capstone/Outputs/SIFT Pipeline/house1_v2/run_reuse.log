@@ -1,0 +1,15 @@
+[     0s] calibration loaded from stereo_calibration.npz (stereo RMS 0.403 px)
+[    11s] features reused from cache
+[    11s] 941/950 frames with SIFT stereo matches (median 2606 per frame)
+[    11s] frame links reused from cache
+[    11s] 3565 verified frame links (of 17312 pairs)
+[    11s] bundle adjustment reused from cache (155 frames, disparity offset -0.006 px)
+[    91s] dense: 44173436 points from 140 frames; skipped (SGBM disagrees with SIFT): [(10, 0.22), (56, 0.04), (120, 0.13), (130, 0.19), (150, 0.18), (157, 0.21), (159, 0.13), (309, 0.13), (382, 0.13), (385, 0.15), (386, 0.23), (411, 0.24), (427, 0.11), (439, 0.17), (453, 0.18)]
+[   133s] fused: 29085725 points seen by >= 2 frames -> 5697260 after 10.0 mm voxels
+[   163s] ground: largest plane was not horizontal; up from cameras
+[   195s] TSDF (20.0 mm voxels, 60.0 mm truncation, 140 frames): 458270 surface points on the object
+[   196s] object: 445759 points, extent [12140. 11380.  6568.] mm -> house1_cloud.ply
+[Open3D WARNING] Write Ply clamped color value to valid range
+[   222s] mesh: 1495496 triangles, 1 component(s) -> house1_mesh.stl
+[   225s] measurements:
+[   225s] done -> outputs\11_sift_pipeline\house1_v2

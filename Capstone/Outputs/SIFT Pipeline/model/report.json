@@ -1,0 +1,192 @@
+{
+ "dataset": "model",
+ "calibration": {
+  "stereo_rms_px": 0.4028860875095577,
+  "pairs": 127,
+  "baseline_mm": 177.77955016983316,
+  "rect_focal_px": 1748.7736876930146,
+  "square_check_mm": [
+   23.371543884277344,
+   0.38943585753440857
+  ]
+ },
+ "rig_on_data": {
+  "matches": 71945,
+  "frames": 36,
+  "rotation_deg": [
+   -0.2902,
+   -0.222,
+   0.1124
+  ],
+  "dy_median_before_px": -9.2882080078125,
+  "dy_median_after_px": 0.0054931640625,
+  "dy_mad_after_px": 0.4328765869140625,
+  "sampson_median_px": 6.781174977452484
+ },
+ "frames": {
+  "pairs": 72,
+  "usable": 72,
+  "stereo_kp_median": 4964
+ },
+ "sfm": {
+  "frames_posed": 70,
+  "links": 249,
+  "links_removed": 36,
+  "tracks": 56205,
+  "observations": 134295,
+  "reproj_median_px": 0.4368489627728653,
+  "reproj_p90_px": 1.0956573045237894,
+  "disparity_offset_px": 0.12212318085278154
+ },
+ "dense": {
+  "points": 8912517,
+  "frames": 67,
+  "skipped": [
+   [
+    7,
+    0.05
+   ],
+   [
+    26,
+    0.16
+   ],
+   [
+    31,
+    0.09
+   ]
+  ]
+ },
+ "tsdf": {
+  "voxel_mm": 4.0,
+  "trunc_mm": 15.0,
+  "grid": [
+   341,
+   340,
+   321
+  ],
+  "frames": 67,
+  "surface_points": 334808
+ },
+ "mesh": {
+  "poisson_depth": 9,
+  "triangles": 1236023,
+  "components": 1,
+  "extent_mm": [
+   1285.7,
+   1269.4,
+   1219.0
+  ]
+ },
+ "measurements": {
+  "ground_to_roof_top_in": 47.61412471741204,
+  "footprint_in": [
+   25.54200806698296,
+   37.993829679406836
+  ],
+  "wall_faces_in": [
+   23.87,
+   23.14,
+   21.38,
+   12.86,
+   10.6,
+   9.53
+  ],
+  "siding_walls": [
+   {
+    "normal": [
+     0.769,
+     -0.64,
+     0.009
+    ],
+    "n": 60147,
+    "brightness_period_mm": 100.19999999999771,
+    "brightness_strength": 1.0486200403008445,
+    "depth_period_mm": 98.09999999999783,
+    "depth_strength": 1.0162714795367636
+   },
+   {
+    "normal": [
+     0.652,
+     0.758,
+     -0.028
+    ],
+    "n": 18524,
+    "brightness_period_mm": 101.39999999999765,
+    "brightness_strength": 0.8979540861709775,
+    "depth_period_mm": 104.29999999999748,
+    "depth_strength": 0.4047946472240612
+   },
+   {
+    "normal": [
+     0.778,
+     -0.628,
+     -0.004
+    ],
+    "n": 17248,
+    "brightness_period_mm": 103.59999999999752,
+    "brightness_strength": 0.48124900372051127,
+    "depth_period_mm": 96.8999999999979,
+    "depth_strength": 0.535225440997662
+   },
+   {
+    "normal": [
+     0.75,
+     -0.661,
+     0.006
+    ],
+    "n": 14678,
+    "brightness_period_mm": 100.3499999999977,
+    "brightness_strength": 0.7063121784175027,
+    "depth_period_mm": 95.94999999999796,
+    "depth_strength": 0.6538035023379607
+   }
+  ],
+  "siding_course_in": 3.950787401574713,
+  "roof_in": [
+   31.770154136171644,
+   39.51107428503628
+  ],
+  "roof_slope_deg": 13.673510921793127,
+  "roof_high_edge_in": 47.654394998520814,
+  "roof_low_edge_in": 40.06308275206581,
+  "vs_tape": {
+   "ground_to_roof_top": {
+    "measured_in": 47.654,
+    "tape_in": 47.625,
+    "error_in": 0.029,
+    "error_pct": 0.06
+   },
+   "ground_to_roof_low_edge": {
+    "measured_in": 40.063,
+    "tape_in": 41.5625,
+    "error_in": -1.499,
+    "error_pct": -3.61
+   },
+   "roof_long": {
+    "measured_in": 39.511,
+    "tape_in": 40.0,
+    "error_in": -0.489,
+    "error_pct": -1.22
+   },
+   "siding_course": {
+    "measured_in": 3.951,
+    "tape_in": 4.0,
+    "error_in": -0.049,
+    "error_pct": -1.23
+   },
+   "footprint_long": {
+    "measured_in": 37.994,
+    "tape_in": 38.0,
+    "error_in": -0.006,
+    "error_pct": -0.02
+   },
+   "footprint_short": {
+    "measured_in": 25.542,
+    "tape_in": 25.9375,
+    "error_in": -0.395,
+    "error_pct": -1.52
+   }
+  }
+ },
+ "runtime_s": 235.9812717437744
+}
